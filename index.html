@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f6f8">
+  <title>MCA Job Openings | Tamil Nadu &amp; Central</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">JOB BOARD · UPDATED DEC 29, 2026</p>
+      <h1>Find your next<br><span>government role.</span></h1>
+      <p class="intro">Tamil Nadu, Central Government &amp; PSU opportunities for BCA + MCA graduates.</p>
+      <div class="summary" aria-live="polite">
+        <div><strong id="job-count">—</strong><span>openings listed</span></div>
+        <div><strong id="vacancy-count">—</strong><span>total vacancies</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="toolbar" aria-label="Filter jobs">
+      <label class="search-wrap"><span class="sr-only">Search jobs</span><span aria-hidden="true">⌕</span>
+        <input id="search" type="search" placeholder="Search roles, organizations..." autocomplete="off">
+      </label>
+      <div class="filters">
+        <label><span class="sr-only">Filter by status</span><select id="status"><option value="">All statuses</option></select></label>
+        <label><span class="sr-only">Filter by sector</span><select id="sector"><option value="">All sectors</option></select></label>
+      </div>
+    </section>
+    <div id="result-label" class="result-label"></div>
+    <section id="jobs" class="jobs" aria-live="polite"></section>
+  </main>
+  <footer>Always verify eligibility and deadlines on the official recruitment portal.</footer>
+  <script src="app.js"></script>
+</body>
+</html>
